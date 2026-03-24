@@ -1,0 +1,170 @@
+Documento de Requisitos de Software: EducaRecicla
+
+Versão: 1.2
+Data: 15 de Outubro de 2025
+
+1. Introdução
+
+1.1. Propósito
+
+Este documento detalha os requisitos funcionais e não funcionais para o desenvolvimento do aplicativo móvel EducaRecicla. O objetivo do aplicativo é educar, engajar e capacitar os usuários em práticas de reciclagem e reaproveitamento de resíduos sólidos, utilizando tecnologia de inteligência artificial, gamificação e dados ambientais localizados para transformar a maneira como a sociedade interage com o lixo e promover a economia circular.
+
+1.2. Escopo do Produto
+
+O EducaRecicla é uma plataforma móvel projetada para ser um assistente pessoal de sustentabilidade, com as seguintes funcionalidades centrais:
+
+Identificar e classificar diferentes tipos de resíduos sólidos através da câmera do celular, desmistificando a complexidade da separação de materiais e oferecendo respostas instantâneas sobre o descarte correto.
+
+Fornecer informações claras e tutoriais práticos sobre como reciclar ou reaproveitar cada item, transformando o que seria lixo em um recurso valioso, seja através do artesanato, compostagem ou da preparação adequada para a coleta seletiva.
+
+Analisar e apresentar o impacto ambiental do descarte de resíduos na região específica do usuário, criando uma conexão tangível entre as ações individuais e as consequências coletivas, tanto positivas quanto negativas.
+
+Incentivar a adoção de hábitos sustentáveis por meio de desafios comunitários, recompensas e rankings, construindo uma comunidade proativa e colaborativa em torno de um objetivo comum: um planeta mais limpo.
+
+1.3. Público-Alvo
+
+O aplicativo destina-se a um público geral e diversificado, incluindo, mas não se limitando a:
+
+Cidadãos preocupados com o meio ambiente, independentemente do seu nível de conhecimento prévio, que buscam uma ferramenta confiável para guiar suas ações diárias.
+
+Famílias que desejam implementar práticas de reciclagem em casa de forma educativa, buscando envolver e ensinar crianças e adultos sobre a importância da separação e redução de lixo.
+
+Estudantes e educadores interessados em sustentabilidade, que procuram ferramentas práticas e interativas para projetos pedagógicos, feiras de ciências e atividades de conscientização.
+
+Comunidades, condomínios e gestores de espaços coletivos que buscam organizar e otimizar iniciativas de coleta seletiva, engajando moradores e colaboradores de forma eficiente.
+
+2. Requisitos Funcionais (RF)
+
+2.1. Módulo de Reconhecimento de Resíduos
+
+RF001: O sistema deve permitir que o usuário capture uma foto de um resíduo sólido usando a câmera do dispositivo ou selecione uma imagem da galeria.
+
+RF002: O sistema deve utilizar um modelo de inteligência artificial para analisar a imagem capturada e identificar o tipo de material com a maior especificidade possível (ex: Plástico PET, Plástico PP, Vidro transparente, Papelão ondulado, Alumínio, Aço, Embalagem longa-vida, Resíduo Orgânico).
+
+RF003: O sistema deve permitir que o usuário escaneie o código de barras de um produto para uma identificação rápida e precisa de sua embalagem.
+
+RF004: Ao escanear o código de barras, o sistema deve consultar uma base de dados (que pode ser alimentada por fabricantes) para obter informações detalhadas sobre a composição e os materiais da embalagem do produto, classificando-o automaticamente.
+
+RF005: Após a identificação, o sistema deve exibir ao usuário uma confirmação do material detectado, com a opção de corrigir a classificação. Esse feedback do usuário deve ser utilizado para o retreinamento e a melhoria contínua do modelo de IA.
+
+2.2. Módulo de Instruções e Tutoriais
+
+RF006: Para cada material identificado, o sistema deve apresentar uma lista clara e organizada de alternativas para descarte correto e reaproveitamento, idealmente priorizadas pelo impacto ambiental positivo.
+
+RF007: As alternativas devem incluir, mas não se limitar a:
+
+Preparação para a coleta seletiva: Instruções visuais sobre como limpar, secar e desmontar embalagens para otimizar o processo de reciclagem.
+
+Pontos de coleta voluntária: Um mapa interativo, integrado a serviços como Google Maps, mostrando os ecopontos, cooperativas e locais de descarte mais próximos do usuário, com rotas e horários de funcionamento.
+
+Tutoriais de reaproveitamento artesanal: Guias passo a passo para projetos "Faça Você Mesmo" (DIY), como transformar garrafas PET em vasos autoirrigáveis ou potes de vidro em objetos de decoração.
+
+Guias de compostagem: Informações detalhadas sobre diferentes métodos de compostagem doméstica (vermicompostagem, compostagem seca) para resíduos orgânicos, explicando o que pode e o que não pode ser compostado.
+
+RF008: Os tutoriais devem conter texto claro, imagens de alta qualidade e vídeos curtos (otimizados para visualização móvel e com legendas) para facilitar a compreensão e execução dos projetos.
+
+RF009: O usuário deve poder salvar ou favoritar tutoriais e pontos de coleta em uma área pessoal para consulta rápida e fácil no futuro.
+
+2.3. Módulo de Análise Ambiental
+
+RF010: O aplicativo deve solicitar permissão para acessar a localização (GPS) do usuário, explicando claramente que essa informação será usada para fornecer dados ambientais personalizados.
+
+RF011: Com base na localização, o sistema deve coletar e analisar dados públicos (de prefeituras, ONGs) e dados gerados pela comunidade de usuários sobre a gestão de resíduos na região (ex: taxas de reciclagem, volume de lixo em aterros, principais contaminantes).
+
+RF012: O sistema deve gerar um relatório personalizado e dinâmico para o usuário, contendo:
+
+O impacto negativo do descarte incorreto na sua localidade (ex: poluição de rios e solos, emissão de gases de efeito estufa, custos públicos com limpeza urbana).
+
+Os benefícios mensuráveis gerados pela reciclagem na região (ex: empregos criados em cooperativas, economia de água e energia, quantidade de CO₂ que deixou de ser emitida).
+
+RF013: O relatório deve usar gráficos interativos e uma linguagem visualmente atraente para apresentar os dados, sendo atualizado periodicamente (ex: mensalmente) para que o usuário possa acompanhar o progresso local.
+
+2.4. Módulo de Gamificação e Engajamento
+
+RF014: O sistema deve propor desafios periódicos, individuais e comunitários (ex: "Recicle 10 garrafas PET esta semana" ou "Nosso bairro: vamos reciclar 100 kg de papel juntos este mês!").
+
+RF015: O usuário deve poder registrar suas ações de reciclagem no aplicativo para pontuar e completar desafios. A validação pode ocorrer por escaneamento de QR Code em pontos de coleta parceiros ou por verificação comunitária no feed.
+
+RF016: O sistema deve manter um ranking (local, municipal, entre amigos e geral) que exibe os usuários mais engajados, com filtros por período (semanal, mensal, anual).
+
+RF017: Ao atingir metas e completar desafios, os usuários devem ganhar pontos e recompensas virtuais, como medalhas e selos de conquistas (ex: "Mestre da Compostagem", "Guardião dos Plásticos").
+
+RF018: O sistema deve prever futuras parcerias para que pontos acumulados possam ser trocados por benefícios reais, como descontos em estabelecimentos locais sustentáveis (lojas a granel, feiras de orgânicos, etc.).
+
+RF019: Deve haver uma área comunitária (feed social) onde os usuários possam compartilhar fotos de suas criações de reaproveitamento, dicas de sustentabilidade, fazer perguntas e interagir com as publicações de outros membros (curtir, comentar).
+
+3. Requisitos Não Funcionais (RNF)
+
+3.1. Usabilidade e Interface
+
+RNF001: A interface deve ser intuitiva, limpa e de fácil navegação, seguindo as diretrizes de design das plataformas nativas (Material Design para Android e Human Interface Guidelines para iOS) para proporcionar uma experiência familiar e agradável.
+
+RNF002: O tempo de resposta para o reconhecimento de imagem não deve exceder 3 segundos em condições ideais de conexão, e um indicador de progresso deve ser exibido durante a análise. O app deve prever um modo de funcionamento offline ou em baixa conectividade.
+
+RNF003: O aplicativo deve ser acessível, garantindo compatibilidade com leitores de tela (TalkBack/VoiceOver), oferecendo textos de alto contraste, fontes escaláveis e alternativas em texto para imagens.
+
+3.2. Desempenho
+
+RNF004: O aplicativo deve ter um consumo otimizado de bateria, dados móveis e processamento, priorizando o processamento de imagens no lado do servidor sempre que possível.
+
+RNF005: O aplicativo deve funcionar de forma fluida em dispositivos intermediários e de ponta, mantendo uma alta taxa de quadros (próxima a 60 FPS) para animações e transições suaves.
+
+3.3. Confiabilidade
+
+RNF006: A precisão do modelo de IA na identificação de materiais deve ser superior a 90%, e o sistema deve indicar claramente seu nível de confiança, especialmente para itens ambíguos ou complexos.
+
+RNF007: As informações, dados ambientais e tutoriais fornecidos devem ser precisos, baseados em fontes confiáveis e periodicamente revisados por especialistas da área ambiental.
+
+RNF008: O sistema deve ter uma disponibilidade de 99.5% do tempo, garantindo que os usuários possam acessá-lo sempre que necessário.
+
+3.4. Segurança e Privacidade
+
+RNF009: Todos os dados de localização e informações pessoais dos usuários devem ser armazenados de forma segura e criptografada (em trânsito e em repouso), e devem ser anonimizados para a geração de relatórios públicos.
+
+RNF010: A política de privacidade deve ser transparente, escrita em linguagem clara e facilmente acessível dentro do aplicativo, detalhando como os dados são coletados, usados e protegidos.
+
+3.5. Compatibilidade
+
+RNF011: O aplicativo deve ser compatível com as versões mais recentes e algumas anteriores dos sistemas operacionais Android (versão 8.0 ou superior) e iOS (versão 13.0 ou superior), garantindo que a interface se adapte de forma responsiva a diferentes tamanhos e densidades de tela (smartphones e tablets).
+
+4. Requisitos Arquitetônicos (RA)
+
+4.1. Arquitetura do Cliente (Mobile)
+
+RA001 - Padrão de Arquitetura: A aplicação deve adotar um padrão de arquitetura moderno e reativo, como MVVM (Model-View-ViewModel) ou MVI (Model-View-Intent), para garantir a separação de responsabilidades, testabilidade e manutenibilidade do código.
+
+RA002 - Modularização: O código-fonte deve ser modularizado por funcionalidade (ex: auth, recognition, gamification, content). Isso acelera o tempo de compilação, facilita o trabalho em equipe e permite a reutilização de componentes.
+
+RA003 - Gerenciamento de Estado: Deve ser utilizada uma biblioteca de gerenciamento de estado centralizado (ex: Redux, BLoC) para lidar com a complexidade do estado da aplicação, especialmente nos módulos de gamificação e desafios.
+
+RA004 - Persistência Local: O aplicativo deve usar um banco de dados local (ex: Room para Android, CoreData/SwiftData para iOS) para armazenar em cache dados essenciais, como tutoriais favoritados e informações do perfil do usuário, garantindo uma experiência de uso offline funcional.
+
+RA005 - Camada de Rede: A comunicação com o backend deve ser abstraída em uma camada de serviço dedicada, que gerenciará as requisições HTTP/S, o tratamento de erros e a serialização/desserialização de dados (JSON).
+
+4.2. Arquitetura do Servidor (Backend)
+
+RA006 - Microsserviços: A arquitetura do backend deve ser baseada em microsserviços para garantir escalabilidade, resiliência e agilidade no desenvolvimento. Serviços distintos devem ser criados para:
+
+Serviço de Usuários e Autenticação: Gerencia perfis, login e segurança.
+
+Serviço de Conteúdo: Fornece os tutoriais e guias de reciclagem.
+
+Serviço de Gamificação: Controla os desafios, pontos e rankings.
+
+Serviço de IA: Responsável por receber imagens e retornar a classificação dos materiais.
+
+RA007 - API Gateway: Um API Gateway deve ser implementado para servir como um ponto de entrada único para todas as requisições do cliente, simplificando a comunicação e a segurança. A comunicação deve ser feita via APIs RESTful bem documentadas.
+
+RA008 - Banco de Dados: A estratégia de persistência deve ser poliglota. Um banco de dados relacional (ex: PostgreSQL) é recomendado para dados estruturados (usuários, desafios), enquanto um banco de dados NoSQL (ex: MongoDB) pode ser usado para dados mais flexíveis, como o conteúdo dos tutoriais.
+
+RA009 - Comunicação Assíncrona: Um message broker (ex: RabbitMQ, Kafka) deve ser utilizado para a comunicação assíncrona entre os microsserviços, garantindo o desacoplamento e a resiliência do sistema (ex: para notificar o serviço de gamificação quando um usuário completa uma ação).
+
+4.3. Infraestrutura e DevOps
+
+RA010 - Computação em Nuvem: A infraestrutura deve ser hospedada em um provedor de nuvem robusto (ex: AWS, Google Cloud, Azure) para aproveitar serviços gerenciados, escalabilidade e segurança.
+
+RA011 - Conteinerização: Todos os microsserviços devem ser conteinerizados (usando Docker) e orquestrados (usando Kubernetes) para padronizar os ambientes de desenvolvimento e produção, facilitando a implantação e o escalonamento.
+
+RA012 - CI/CD (Integração e Entrega Contínuas): Devem ser implementados pipelines de CI/CD (ex: com GitHub Actions, Jenkins) para automatizar os processos de build, teste e deploy tanto do aplicativo móvel quanto dos serviços de backend, garantindo entregas rápidas e seguras.
+
+RA013 - Monitoramento e Observabilidade: A plataforma deve contar com ferramentas de monitoramento, logging e tracing (ex: Prometheus, Grafana, Datadog) para fornecer uma visão completa da saúde do sistema, permitindo a identificação e resolução proativa de problemas.
