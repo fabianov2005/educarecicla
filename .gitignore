@@ -8,7 +8,7 @@
 .buildlog/
 .history
 .svn/
-models/
+backend-springboot/models/
 migrate_working_dir/
 
 # IntelliJ related
